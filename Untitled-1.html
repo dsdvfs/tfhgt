@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🍽 Вкусное Меню — Видео-рецепты</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #fff8ec, #ffe0b2);
+      margin: 0;
+      scroll-behavior: smooth;
+      transition: background 0.3s;
+    }
+
+    header {
+      background-color: #ff7b00;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    nav {
+      background: #fff3e0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #ff7b00;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #e65100;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+      padding: 40px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeUp 0.8s forwards;
+    }
+
+    @keyframes fadeUp {
+      0% {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card:nth-child(1) { animation-delay: 0.2s; }
+    .card:nth-child(2) { animation-delay: 0.6s; }
+    .card:nth-child(3) { animation-delay: 1s; }
+    .card:nth-child(4) { animation-delay: 1.4s; }
+    .card:nth-child(5) { animation-delay: 1.8s; }
+    .card:nth-child(6) { animation-delay: 2.2s; }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card h2 {
+      color: #ff7b00;
+      margin: 10px 0;
+      font-size: 20px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 220px;
+      border: none;
+      transition: transform 0.3s ease;
+    }
+
+    iframe:hover {
+      transform: scale(1.03);
+    }
+
+    footer {
+      background: #ff7b00;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+
+    p {
+      color: #555;
+      font-size: 15px;
+    }
+
+    /* Кнопка "наверх" */
+    #toTop {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background-color: #ff7b00;
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+      display: none;
+      transition: all 0.3s ease;
+    }
+
+    #toTop:hover {
+      background-color: #e65100;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+
+  <header>🍕 Вкусное Меню — Видео-рецепты от популярных поваров</header>
+
+  <nav>
+    <a href="#menu">Меню</a>
+    <a href="#about">О нас</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <section id="menu">
+    <h1>Популярные блюда</h1>
+    <div class="menu">
+
+      <div class="card">
+        <img src="https://img.freepik.com/free-photo/delicious-pizza-with-ingredients_23-2148723618.jpg" alt="Пицца">
+        <div class="card-content">
+          <h2>Пицца Маргарита</h2>
+          <p>Хрустящее тесто, томатный соус и ароматная моцарелла.</p>
+        </div>
+        <iframe src="https://www.youtube.com/embed/eF58Z5PO-0c" allowfullscreen></iframe>
+      </div>
+
+      <div class="card">
+        <img src="https://img.freepik.com/free-photo/sushi-set-with-chopsticks_114579-14463.jpg" alt="Суши">
+        <div class="card-content">
+          <h2>Суши сет</h2>
+          <p>Набор свежих роллов с лососем, угрём и авокадо.</p>
+        </div>
+        <iframe src="https://www.youtube.com/embed/cipXcPOk-rs" allowfullscreen></iframe>
+      </div>
+
+      <div class="card">
+        <img src="https://img.freepik.com/free-photo/side-view-hamburger-with-french-fries_141793-16444.jpg" alt="Бургер">
+        <div class="card-content">
+          <h2>Бургер классический</h2>
+          <p>Сочный говяжий котлет, сыр, овощи и фирменный соус.</p>
+        </div>
+        <iframe src="https://www.youtube.com/embed/1JUF1VjTr1Y" allowfullscreen></iframe>
+      </div>
+
+      <div class="card">
+        <img src="https://img.freepik.com/free-photo/fresh-vegetable-salad-with-tomatoes-cucumbers-lettuce_140725-10234.jpg" alt="Салат">
+        <div class="card-content">
+          <h2>Овощной салат</h2>
+          <p>Лёгкое и полезное сочетание свежих овощей с маслом.</p>
+        </div>
+        <iframe src="https://www.youtube.com/embed/4V1SCsXtGB4" allowfullscreen></iframe>
+      </div>
+
+      <div class="card">
+        <img src="https://img.freepik.com/free-photo/spaghetti-with-tomato-sauce-and-basil_1220-4021.jpg" alt="Паста">
+        <div class="card-content">
+          <h2>Паста Болоньезе</h2>
+          <p>Традиционная итальянская паста с мясным соусом.</p>
+        </div>
+        <iframe src="https://www.youtube.com/embed/9s1R3mR6zUE" allowfullscreen></iframe>
+      </div>
+
+      <div class="card">
+        <img src="https://img.freepik.com/free-photo/chocolate-cake-with-cherries_23-2148829604.jpg" alt="Десерт">
+        <div class="card-content">
+          <h2>Шоколадный торт</h2>
+          <p>Воздушный бисквит с какао и глазурью из чёрного шоколада.</p>
+        </div>
+        <iframe src="https://www.youtube.com/embed/4uP4bT2V5Bc" allowfullscreen></iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about">
+    <h1>О нас</h1>
+    <p>Мы собираем лучшие рецепты от популярных русскоязычных поваров.  
+    Каждый рецепт сопровождается видео, чтобы вы могли повторить блюдо дома!</p>
+  </section>
+
+  <section id="contacts">
+    <h1>Контакты</h1>
+    <p>📞 Телефон: +7 (777) 123-45-67</p>
+    <p>📧 Email: info@vkusnoe-menu.ru</p>
+    <p>📍 Адрес: г. Москва, ул. Гурманская, 7</p>
+  </section>
+
+  <footer>© 2025 Вкусное Меню — все права защищены</footer>
+
+  <button id="toTop">↑ Наверх</button>
+
+  <script>
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 500) {
+        toTop.style.display = 'block';
+      } else {
+        toTop.style.display = 'none';
+      }
+    });
+
+    toTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
